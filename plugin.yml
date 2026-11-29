@@ -1,0 +1,5 @@
+name: DragonEggPower
+version: ${project.version}
+main: dev.dragoneggpower.DragonEggPower
+api-version: '1.21'
+description: Holding the dragon egg grants Resistance II and Fire Resistance. A dropped egg glows with a purple name tag.
